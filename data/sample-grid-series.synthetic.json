@@ -1,0 +1,312 @@
+{
+    "_synthetic": true,
+    "disclaimer": "SYNTHETIC SAMPLE \u2014 invented teams, players and results in a GRID-style shape, for adapter testing and demos only. This is NOT real GRID data and no real match was recorded.",
+    "meta": {
+        "note": "meta.ourTeam tells the adapter which side is 'us'; a real GRID export would pass --our-team instead. 'Smolder' is deliberately outside DraftLens' bundled 75-champion pool to demonstrate out-of-pool reporting (kept and listed, never silently dropped).",
+        "ourTeam": "Synthetic Harbor Five"
+    },
+    "series": {
+        "games": [
+            {
+                "bans": [
+                    {
+                        "champion_name": "Azir",
+                        "draft_order": 1,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Taliyah",
+                        "draft_order": 2,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Sejuani",
+                        "draft_order": 3,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Xin Zhao",
+                        "draft_order": 4,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Renata",
+                        "draft_order": 5,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Lulu",
+                        "draft_order": 6,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Caitlyn",
+                        "draft_order": 13,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Corki",
+                        "draft_order": 14,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Aatrox",
+                        "draft_order": 15,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Xayah",
+                        "draft_order": 16,
+                        "team_name": "Synthetic Harbor Five"
+                    }
+                ],
+                "date": "2026-12-01",
+                "game_id": "synthetic-series-001-g1",
+                "game_number": 1,
+                "picks": [
+                    {
+                        "champion_name": "K'Sante",
+                        "draft_order": 7,
+                        "player_name": "Anchor (synthetic)",
+                        "position": "Top",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Rumble",
+                        "draft_order": 8,
+                        "player_name": "North-Top (synthetic)",
+                        "position": "Top",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Nocturne",
+                        "draft_order": 9,
+                        "player_name": "North-Jungle (synthetic)",
+                        "position": "Jungle",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Vi",
+                        "draft_order": 10,
+                        "player_name": "Compass (synthetic)",
+                        "position": "Jungle",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Ahri",
+                        "draft_order": 11,
+                        "player_name": "Signal (synthetic)",
+                        "position": "Mid",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Syndra",
+                        "draft_order": 12,
+                        "player_name": "North-Mid (synthetic)",
+                        "position": "Mid",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Kai'Sa",
+                        "draft_order": 17,
+                        "player_name": "North-ADC (synthetic)",
+                        "position": "ADC",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Ashe",
+                        "draft_order": 18,
+                        "player_name": "Lantern (synthetic)",
+                        "position": "ADC",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Nautilus",
+                        "draft_order": 19,
+                        "player_name": "Harbor (synthetic)",
+                        "position": "Support",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Rakan",
+                        "draft_order": 20,
+                        "player_name": "North-Support (synthetic)",
+                        "position": "Support",
+                        "team_name": "Synthetic Northwind Five"
+                    }
+                ],
+                "teams": [
+                    {
+                        "side": "blue",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "early_invade": 0,
+                        "first_baron": 0,
+                        "first_dragon": 1,
+                        "first_herald": 0,
+                        "gold15": -320,
+                        "side": "red",
+                        "team_name": "Synthetic Northwind Five"
+                    }
+                ],
+                "winner_team_name": "Synthetic Harbor Five"
+            },
+            {
+                "bans": [
+                    {
+                        "champion_name": "Akali",
+                        "draft_order": 1,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Azir",
+                        "draft_order": 2,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Graves",
+                        "draft_order": 3,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Kindred",
+                        "draft_order": 4,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Lulu",
+                        "draft_order": 5,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "LeBlanc",
+                        "draft_order": 6,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Ezreal",
+                        "draft_order": 13,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Caitlyn",
+                        "draft_order": 14,
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Milio",
+                        "draft_order": 15,
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Camille",
+                        "draft_order": 16,
+                        "team_name": "Synthetic Northwind Five"
+                    }
+                ],
+                "date": "2026-12-01",
+                "game_id": "synthetic-series-001-g2",
+                "game_number": 2,
+                "picks": [
+                    {
+                        "champion_name": "Renekton",
+                        "draft_order": 7,
+                        "player_name": "North-Top (synthetic)",
+                        "position": "Top",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Jax",
+                        "draft_order": 8,
+                        "player_name": "Anchor (synthetic)",
+                        "position": "Top",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Jarvan IV",
+                        "draft_order": 9,
+                        "player_name": "Compass (synthetic)",
+                        "position": "Jungle",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Lee Sin",
+                        "draft_order": 10,
+                        "player_name": "North-Jungle (synthetic)",
+                        "position": "Jungle",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Sylas",
+                        "draft_order": 11,
+                        "player_name": "North-Mid (synthetic)",
+                        "position": "Mid",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Orianna",
+                        "draft_order": 12,
+                        "player_name": "Signal (synthetic)",
+                        "position": "Mid",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Varus",
+                        "draft_order": 17,
+                        "player_name": "Lantern (synthetic)",
+                        "position": "ADC",
+                        "team_name": "Synthetic Harbor Five"
+                    },
+                    {
+                        "champion_name": "Smolder",
+                        "draft_order": 18,
+                        "player_name": "North-ADC (synthetic)",
+                        "position": "ADC",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Karma",
+                        "draft_order": 19,
+                        "player_name": "North-Support (synthetic)",
+                        "position": "Support",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "champion_name": "Thresh",
+                        "draft_order": 20,
+                        "player_name": "Harbor (synthetic)",
+                        "position": "Support",
+                        "team_name": "Synthetic Harbor Five"
+                    }
+                ],
+                "teams": [
+                    {
+                        "early_invade": 1,
+                        "first_baron": 1,
+                        "first_dragon": 1,
+                        "first_herald": 1,
+                        "gold15": 540,
+                        "side": "blue",
+                        "team_name": "Synthetic Northwind Five"
+                    },
+                    {
+                        "side": "red",
+                        "team_name": "Synthetic Harbor Five"
+                    }
+                ],
+                "winner_team_name": "Synthetic Northwind Five"
+            }
+        ],
+        "series_id": "synthetic-series-001",
+        "teams": [
+            {
+                "team_name": "Synthetic Harbor Five"
+            },
+            {
+                "team_name": "Synthetic Northwind Five"
+            }
+        ]
+    },
+    "source": "synthetic-sample"
+}
